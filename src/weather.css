@@ -1,0 +1,117 @@
+/* Global-ish resets for the component only (no root class required) */
+* {
+  box-sizing: border-box;
+}
+
+.weather-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #e8f0d4 0%, #f2e6a9 100%);
+}
+
+/* Card that holds the weather UI */
+.weather-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  border: 1px solid #e5e7eb;
+}
+
+/* Title styling */
+.weather-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Input and button row */
+.field-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.input-field {
+  flex: 1 1 60%;
+  min-width: 180px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color .2s;
+}
+.input-field:focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(59,130,246,.15);
+}
+
+.primary-btn {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 0;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .1s ease-in-out, background .2s;
+}
+.primary-btn:hover {
+  background: #1e40af;
+}
+.primary-btn:active {
+  transform: translateY(1px);
+}
+
+/* Status messages */
+.status {
+  text-align: center;
+  font-size: 0.95rem;
+  margin: 8px 0 12px;
+}
+.loading {
+  color: #374151;
+}
+.error {
+  color: #dc2626;
+}
+.success {
+  color: #10b981;
+}
+
+/* Weather data display */
+.data {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+}
+.data-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.data-name {
+  font-weight: 600;
+}
+.data-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 520px) {
+  .weather-card { padding: 18px; }
+  .weather-title { font-size: 1.5rem; }
+}
